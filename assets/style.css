@@ -216,7 +216,7 @@ figcaption b { color: var(--text); font-weight: 600; }
 @media (max-width: 860px) { .feature { grid-template-columns: 1fr; gap: 16px; } }
 
 /* ---------- current projects ---------- */
-.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 40px; }
 .project figure { margin: 0 0 14px; }
 .project video { aspect-ratio: 4 / 3; height: auto; width: 100%; object-fit: contain; background: #0b0c10; border-color: #0b0c10; }
 .project .k { font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 4px; }
@@ -224,7 +224,7 @@ figcaption b { color: var(--text); font-weight: 600; }
 .project p { font-size: .94rem; color: var(--muted); }
 .project .meta { font-size: .85rem; margin: 0; }
 #now { scroll-margin-top: 84px; }
-@media (max-width: 960px) { .projects { grid-template-columns: 1fr; max-width: 620px; } }
+@media (max-width: 760px) { .projects { grid-template-columns: 1fr; max-width: 620px; } }
 
 /* ---------- news ---------- */
 .split { display: grid; grid-template-columns: 1.5fr 1fr; gap: 56px; }
